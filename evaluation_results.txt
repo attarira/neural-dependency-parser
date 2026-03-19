@@ -1,0 +1,10 @@
+Epoch 1: UAS = 65.22, LAS = 58.26
+Epoch 2: UAS = 69.39, LAS = 63.08
+Epoch 3: UAS = 71.37, LAS = 65.46
+Epoch 4: UAS = 72.29, LAS = 66.54
+Epoch 5: UAS = 73.10, LAS = 67.49
+Epoch 6: UAS = 73.56, LAS = 68.00
+Epoch 7: UAS = 73.87, LAS = 68.37
+Epoch 8: UAS = 74.08, LAS = 68.66
+Epoch 9: UAS = 74.16, LAS = 68.78
+Epoch 10: UAS = 74.37, LAS = 68.97
